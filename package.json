@@ -39,26 +39,26 @@
   },
   "homepage": "https://github.com/cloudblue/javascript-rql#readme",
   "dependencies": {
-    "ramda": "^0.27.1"
+    "ramda": "^0.32.0"
   },
   "devDependencies": {
-    "@babel/cli": "^7.10.5",
-    "@babel/core": "^7.10.5",
+    "@babel/cli": "^8.1.5",
+    "@babel/core": "^8.1.5",
     "@babel/plugin-proposal-object-rest-spread": "^7.10.4",
     "@babel/plugin-syntax-dynamic-import": "^7.8.3",
-    "@babel/preset-env": "^7.10.4",
+    "@babel/preset-env": "^8.1.5",
     "babel-eslint": "^10.1.0",
-    "babel-jest": "^29.7.0",
-    "babel-loader": "^8.1.0",
+    "babel-jest": "^30.5.2",
+    "babel-loader": "^10.1.1",
     "babel-plugin-dynamic-import-node": "^2.3.3",
-    "eslint": "^7.5.0",
-    "eslint-config-airbnb-base": "^14.2.0",
+    "eslint": "^10.16.0",
+    "eslint-config-airbnb-base": "^15.0.0",
     "eslint-import-resolver-webpack": "^0.13.11",
     "eslint-loader": "^4.0.2",
     "eslint-plugin-import": "^2.22.0",
-    "eslint-plugin-jest": "^23.20.0",
-    "jest": "^29.7.0",
+    "eslint-plugin-jest": "^29.17.4",
+    "jest": "^30.5.2",
     "webpack": "^5.112.2",
-    "webpack-cli": "^5.1.4"
+    "webpack-cli": "^7.3.3"
   }
 }
