@@ -1,14 +1,7 @@
 version: 2
 updates:
-  - package-ecosystem: "github-actions"
-    directory: "/"
-    schedule:
-      interval: "monthly"
-    cooldown:
-      default-days: 7
-    groups:
-      github-actions:
-        patterns: ["*"]
+  # No github-actions entry yet: CI runs on Travis and the repo has no workflows, so that check
+  # fails on every run. Add the entry back with the first workflow.
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
