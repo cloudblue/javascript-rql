@@ -8,11 +8,19 @@ updates:
       interval: "monthly"
     cooldown:
       default-days: 7
-    open-pull-requests-limit: 2
+    # Room for the major updates that come as their own pull requests, next to the monthly group.
+    open-pull-requests-limit: 5
+    ignore:
+      # ramda 0.29+ changes what the library builds: some not() filters drop out of the query
+      # (2 tests fail). Dependabot counts a 0.x release as a minor update, so it would land in the group.
+      - dependency-name: "ramda"
+        versions: [">=0.29"]
     groups:
       npm-dependencies:
         applies-to: version-updates
         patterns: ["*"]
+        # Major updates come as their own pull requests, so one that fails can't hold back the rest.
+        update-types: ["minor", "patch"]
       npm-security:
         applies-to: security-updates
         patterns: ["*"]
